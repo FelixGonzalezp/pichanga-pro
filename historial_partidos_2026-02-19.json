@@ -1,0 +1,116 @@
+[
+  {
+    "id": 1771473078805,
+    "stadium": "Club Cordillera",
+    "date": "2026-02-19",
+    "scoreA": 0,
+    "scoreB": 0,
+    "teams": {
+      "teamA": [
+        {
+          "name": "Diego",
+          "pos": "MED",
+          "rating": 3,
+          "isGk": true,
+          "id": 1771470008888
+        },
+        {
+          "name": "Felix",
+          "pos": "DEF",
+          "rating": 4,
+          "isGk": false,
+          "id": 1771469990394
+        },
+        {
+          "name": "Miguel",
+          "pos": "DEF",
+          "rating": 3,
+          "isGk": false,
+          "id": 1771470020830
+        },
+        {
+          "name": "Isaac",
+          "pos": "MED",
+          "rating": 4,
+          "isGk": false,
+          "id": 1771470070074
+        },
+        {
+          "name": "Felipes",
+          "pos": "MED",
+          "rating": 2,
+          "isGk": false,
+          "id": 1771469979998
+        },
+        {
+          "name": "Nacho Agrosuper",
+          "pos": "DEL",
+          "rating": 3,
+          "isGk": false,
+          "id": 1771470032979
+        },
+        {
+          "name": "Gus",
+          "pos": "DEL",
+          "rating": 3,
+          "isGk": false,
+          "id": 1771469963034
+        }
+      ],
+      "teamB": [
+        {
+          "name": "Christopher",
+          "pos": "DEF",
+          "rating": 4,
+          "isGk": true,
+          "id": 1771470045654
+        },
+        {
+          "name": "Pepe",
+          "pos": "DEF",
+          "rating": 3,
+          "isGk": false,
+          "id": 1771469944644
+        },
+        {
+          "name": "Emilio",
+          "pos": "DEF",
+          "rating": 5,
+          "isGk": false,
+          "id": 1771469971192
+        },
+        {
+          "name": "Amigo Franco",
+          "pos": "MED",
+          "rating": 4,
+          "isGk": false,
+          "id": 1771470062844
+        },
+        {
+          "name": "Franco",
+          "pos": "DEL",
+          "rating": 5,
+          "isGk": false,
+          "id": 1771469954845
+        },
+        {
+          "name": "Carlos Nacho",
+          "pos": "DEL",
+          "rating": 3,
+          "isGk": false,
+          "id": 1771470001359
+        },
+        {
+          "name": "Bryan",
+          "pos": "DEL",
+          "rating": 3,
+          "isGk": false,
+          "id": 1771470053469
+        }
+      ]
+    },
+    "mode": 7,
+    "rosterId": "ROSTER-V6WNA7",
+    "formationId": "FORM-SQWAIV"
+  }
+]

@@ -1,0 +1,111 @@
+{
+  "id": "FORM-IF3M2M",
+  "date": "19/2/2026",
+  "mode": 7,
+  "tacticA": "2-2-2 (Doble Pareja)",
+  "tacticB": "2-3-1 (Equilibrada)",
+  "teams": {
+    "teamA": [
+      {
+        "name": "Diego",
+        "pos": "MED",
+        "rating": 3,
+        "isGk": true,
+        "id": 1771470008888
+      },
+      {
+        "name": "Felix",
+        "pos": "DEF",
+        "rating": 4,
+        "isGk": false,
+        "id": 1771469990394
+      },
+      {
+        "name": "Miguel",
+        "pos": "DEF",
+        "rating": 3,
+        "isGk": false,
+        "id": 1771470020830
+      },
+      {
+        "name": "Isaac",
+        "pos": "MED",
+        "rating": 4,
+        "isGk": false,
+        "id": 1771470070074
+      },
+      {
+        "name": "Felipes",
+        "pos": "MED",
+        "rating": 2,
+        "isGk": false,
+        "id": 1771469979998
+      },
+      {
+        "name": "Carlos Nacho",
+        "pos": "DEL",
+        "rating": 3,
+        "isGk": false,
+        "id": 1771470001359
+      },
+      {
+        "name": "Gus",
+        "pos": "DEL",
+        "rating": 3,
+        "isGk": false,
+        "id": 1771469963034
+      }
+    ],
+    "teamB": [
+      {
+        "name": "Christopher",
+        "pos": "DEF",
+        "rating": 4,
+        "isGk": true,
+        "id": 1771470045654
+      },
+      {
+        "name": "Pepe",
+        "pos": "DEF",
+        "rating": 3,
+        "isGk": false,
+        "id": 1771469944644
+      },
+      {
+        "name": "Emilio",
+        "pos": "DEF",
+        "rating": 5,
+        "isGk": false,
+        "id": 1771469971192
+      },
+      {
+        "name": "Amigo Franco",
+        "pos": "MED",
+        "rating": 4,
+        "isGk": false,
+        "id": 1771470062844
+      },
+      {
+        "name": "Franco",
+        "pos": "DEL",
+        "rating": 5,
+        "isGk": false,
+        "id": 1771469954845
+      },
+      {
+        "name": "Nacho Agrosuper",
+        "pos": "DEL",
+        "rating": 3,
+        "isGk": false,
+        "id": 1771470032979
+      },
+      {
+        "name": "Bryan",
+        "pos": "DEL",
+        "rating": 3,
+        "isGk": false,
+        "id": 1771470053469
+      }
+    ]
+  }
+}

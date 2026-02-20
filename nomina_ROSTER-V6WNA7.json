@@ -1,0 +1,104 @@
+{
+  "rosterId": "ROSTER-V6WNA7",
+  "exportedAt": "2026-02-19T03:50:04.165Z",
+  "players": [
+    {
+      "name": "Pepe",
+      "pos": "DEF",
+      "rating": 3,
+      "isGk": false,
+      "id": 1771469944644
+    },
+    {
+      "name": "Franco",
+      "pos": "DEL",
+      "rating": 5,
+      "isGk": false,
+      "id": 1771469954845
+    },
+    {
+      "name": "Gus",
+      "pos": "DEL",
+      "rating": 3,
+      "isGk": false,
+      "id": 1771469963034
+    },
+    {
+      "name": "Emilio",
+      "pos": "DEF",
+      "rating": 5,
+      "isGk": false,
+      "id": 1771469971192
+    },
+    {
+      "name": "Felipes",
+      "pos": "MED",
+      "rating": 2,
+      "isGk": false,
+      "id": 1771469979998
+    },
+    {
+      "name": "Felix",
+      "pos": "DEF",
+      "rating": 4,
+      "isGk": false,
+      "id": 1771469990394
+    },
+    {
+      "name": "Carlos Nacho",
+      "pos": "DEL",
+      "rating": 3,
+      "isGk": false,
+      "id": 1771470001359
+    },
+    {
+      "name": "Diego",
+      "pos": "MED",
+      "rating": 3,
+      "isGk": true,
+      "id": 1771470008888
+    },
+    {
+      "name": "Miguel",
+      "pos": "DEF",
+      "rating": 3,
+      "isGk": false,
+      "id": 1771470020830
+    },
+    {
+      "name": "Nacho Agrosuper",
+      "pos": "DEL",
+      "rating": 3,
+      "isGk": false,
+      "id": 1771470032979
+    },
+    {
+      "name": "Christopher",
+      "pos": "DEF",
+      "rating": 4,
+      "isGk": true,
+      "id": 1771470045654
+    },
+    {
+      "name": "Bryan",
+      "pos": "DEL",
+      "rating": 3,
+      "isGk": false,
+      "id": 1771470053469
+    },
+    {
+      "name": "Amigo Franco",
+      "pos": "MED",
+      "rating": 4,
+      "isGk": false,
+      "id": 1771470062844
+    },
+    {
+      "name": "Isaac",
+      "pos": "MED",
+      "rating": 4,
+      "isGk": false,
+      "id": 1771470070074
+    }
+  ]
+}
